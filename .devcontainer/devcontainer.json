@@ -10,7 +10,7 @@
   "postCreateCommand": "mise trust && mise install && mise exec -- pip install 'setuptools<70' && mise exec -- pip install -r requirements.txt",
   "postStartCommand": "sudo /usr/local/share/docker-init.sh true",
   "forwardPorts": [
-    8000
+    8000,
+    8025
   ]
 }
-
