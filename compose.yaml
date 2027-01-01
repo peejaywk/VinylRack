@@ -16,7 +16,7 @@ services:
     environment:
       DATABASE_URL: postgres://vinylrack:vinylrack-dev@db:5432/vinylrack
       SECRET_KEY: insecure-dev-only-not-a-secret
-      DEVELOPMENT: "1"
+      DEBUG: "true"
     ports: ["8000:8000"]
     depends_on:
       db: { condition: service_healthy }
