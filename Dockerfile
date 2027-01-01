@@ -9,6 +9,7 @@ RUN pip install --no-cache-dir 'setuptools<70' \
  && pip install --no-cache-dir -r requirements.txt
 
 COPY . .
+RUN SECRET_KEY=build-only-not-a-secret python manage.py collectstatic --noinput
 RUN useradd --uid 1000 --no-create-home app
 USER app
 
